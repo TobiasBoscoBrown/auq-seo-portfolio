@@ -47,14 +47,14 @@ const observer = new IntersectionObserver((entries) => {
 
 // Add fade-in to all major sections
 document.querySelectorAll(
-  '.why-card, .skill-category, .portfolio-card, .process-step, .contact-card, .stat'
+  '.why-card, .skill-category, .portfolio-card, .bmt-card, .process-step, .contact-card, .stat'
 ).forEach(el => {
   el.classList.add('fade-in');
   observer.observe(el);
 });
 
 // Stagger children within grids
-document.querySelectorAll('.why-grid, .skills-categories, .portfolio-grid, .contact-options').forEach(grid => {
+document.querySelectorAll('.why-grid, .skills-categories, .portfolio-grid, .bmt-grid, .contact-options').forEach(grid => {
   Array.from(grid.children).forEach((child, i) => {
     child.style.transitionDelay = `${i * 80}ms`;
   });
