@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Toby Brown - Senior SEO Specialist Resume</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Georgia', 'Times New Roman', serif;
+      font-size: 10.5pt;
+      color: #1a1a1a;
+      background: #fff;
+      line-height: 1.45;
+    }
+
+    .page {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 36px 44px;
+    }
+
+    /* HEADER */
+    .header {
+      border-bottom: 2.5px solid #1a1a1a;
+      padding-bottom: 12px;
+      margin-bottom: 14px;
+    }
+
+    .name {
+      font-size: 26pt;
+      font-weight: bold;
+      font-family: 'Arial', sans-serif;
+      letter-spacing: -0.5px;
+      color: #111;
+      line-height: 1;
+      margin-bottom: 5px;
+    }
+
+    .title-line {
+      font-family: 'Arial', sans-serif;
+      font-size: 11pt;
+      color: #444;
+      font-weight: normal;
+      margin-bottom: 7px;
+    }
+
+    .contact-line {
+      font-family: 'Arial', sans-serif;
+      font-size: 9.5pt;
+      color: #333;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px 18px;
+    }
+
+    .contact-line span::before {
+      content: '';
+    }
+
+    /* SECTIONS */
+    .section {
+      margin-bottom: 16px;
+    }
+
+    .section-title {
+      font-family: 'Arial', sans-serif;
+      font-size: 9pt;
+      font-weight: bold;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #111;
+      border-bottom: 1px solid #bbb;
+      padding-bottom: 3px;
+      margin-bottom: 9px;
+    }
+
+    /* SUMMARY */
+    .summary p {
+      font-size: 10.5pt;
+      line-height: 1.55;
+      color: #222;
+    }
+
+    /* SKILLS GRID */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 4px 16px;
+    }
+
+    .skill-item {
+      font-family: 'Arial', sans-serif;
+      font-size: 9.5pt;
+      color: #222;
+      padding: 2px 0;
+    }
+
+    .skill-item::before {
+      content: "\2022 ";
+      color: #555;
+    }
+
+    /* EXPERIENCE */
+    .job {
+      margin-bottom: 14px;
+    }
+
+    .job-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 4px;
+      margin-bottom: 1px;
+    }
+
+    .job-title {
+      font-family: 'Arial', sans-serif;
+      font-size: 11pt;
+      font-weight: bold;
+      color: #111;
+    }
+
+    .job-dates {
+      font-family: 'Arial', sans-serif;
+      font-size: 9.5pt;
+      color: #555;
+      white-space: nowrap;
+    }
+
+    .job-company {
+      font-family: 'Arial', sans-serif;
+      font-size: 10pt;
+      color: #444;
+      font-style: italic;
+      margin-bottom: 6px;
+    }
+
+    .job-bullets {
+      list-style: none;
+      padding: 0;
+    }
+
+    .job-bullets li {
+      font-size: 10.5pt;
+      color: #222;
+      padding-left: 14px;
+      position: relative;
+      margin-bottom: 4px;
+      line-height: 1.5;
+    }
+
+    .job-bullets li::before {
+      content: "\2022";
+      position: absolute;
+      left: 2px;
+      color: #444;
+    }
+
+    strong {
+      font-weight: bold;
+      color: #111;
+    }
+
+    /* METRICS CALLOUT */
+    .metrics-bar {
+      display: flex;
+      gap: 0;
+      margin: 8px 0 4px;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      overflow: hidden;
+    }
+
+    .metric-box {
+      flex: 1;
+      text-align: center;
+      padding: 6px 8px;
+      border-right: 1px solid #ddd;
+    }
+
+    .metric-box:last-child { border-right: none; }
+
+    .metric-num {
+      font-family: 'Arial', sans-serif;
+      font-size: 13pt;
+      font-weight: bold;
+      color: #111;
+      display: block;
+      line-height: 1;
+    }
+
+    .metric-label {
+      font-family: 'Arial', sans-serif;
+      font-size: 8pt;
+      color: #666;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    /* EDUCATION */
+    .edu-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 4px;
+    }
+
+    .edu-degree {
+      font-family: 'Arial', sans-serif;
+      font-size: 10.5pt;
+      font-weight: bold;
+      color: #111;
+    }
+
+    .edu-school {
+      font-family: 'Arial', sans-serif;
+      font-size: 10pt;
+      color: #444;
+      font-style: italic;
+    }
+
+    .edu-year {
+      font-family: 'Arial', sans-serif;
+      font-size: 9.5pt;
+      color: #555;
+    }
+
+    /* PRINT */
+    @media print {
+      body { font-size: 10pt; }
+      .page { padding: 24px 32px; max-width: 100%; }
+      .metrics-bar { break-inside: avoid; }
+      .job { break-inside: avoid; }
+    }
+
+    @media (max-width: 600px) {
+      .page { padding: 20px 18px; }
+      .skills-grid { grid-template-columns: repeat(2, 1fr); }
+      .metrics-bar { flex-direction: column; }
+      .metric-box { border-right: none; border-bottom: 1px solid #ddd; }
+      .metric-box:last-child { border-bottom: none; }
+    }
+  </style>
+</head>
+<body>
+<div class="page">
+
+  <!-- HEADER -->
+  <div class="header">
+    <div class="name">Toby Brown</div>
+    <div class="title-line">Senior SEO Specialist &nbsp;|&nbsp; Content SEO &nbsp;|&nbsp; AI Keyword Systems &nbsp;|&nbsp; SaaS &nbsp;|&nbsp; GEO &nbsp;|&nbsp; Analytics</div>
+    <div class="contact-line">
+      <span>tobiasboscob@gmail.com</span>
+      <span>(208) 999-6890</span>
+      <span>Boise, ID</span>
+      <span>tobiasboscobrown.github.io/auq-seo-portfolio</span>
+    </div>
+  </div>
+
+  <!-- SUMMARY -->
+  <div class="section summary">
+    <div class="section-title">Professional Summary</div>
+    <p>
+      SEO Specialist with 5+ years of experience in <strong>content SEO strategy, keyword research, technical SEO,
+      and AI-powered automation systems</strong>. Built an AI keyword relevancy engine at JLS Trading Co. that processed
+      thousands of search terms daily, scored each against product-level thresholds, flagged wasted spend, and surfaced
+      high-intent keywords for bid optimization. Generated <strong>$12,957 in verified Shopify revenue through organic
+      SEO and Google Shopping alone, with zero paid ad spend</strong>. Experienced in <strong>managing authors,
+      coordinating linkbuilders, creating content briefs, and working with cross-functional teams</strong> including
+      developers and designers. Proficient with <strong>GA4, Search Console, Google Ads, Amazon PPC, Helium 10,
+      and AI content workflows</strong>. Strong project management skills across multiple concurrent campaigns.
+    </p>
+  </div>
+
+  <!-- SKILLS -->
+  <div class="section">
+    <div class="section-title">Core Skills &amp; Tools</div>
+    <div class="skills-grid">
+      <div class="skill-item">Content SEO Strategy</div>
+      <div class="skill-item">Content Brief Creation</div>
+      <div class="skill-item">Keyword Research &amp; Gap Analysis</div>
+      <div class="skill-item">Technical SEO Troubleshooting</div>
+      <div class="skill-item">AI Keyword Systems &amp; Automation</div>
+      <div class="skill-item">GEO / LLM Visibility</div>
+      <div class="skill-item">Google Analytics 4</div>
+      <div class="skill-item">Google Search Console</div>
+      <div class="skill-item">Google Ads &amp; Shopping</div>
+      <div class="skill-item">Amazon PPC (SP, SB, SD)</div>
+      <div class="skill-item">Helium 10 / Seller Central</div>
+      <div class="skill-item">Schema Markup &amp; Structured Data</div>
+      <div class="skill-item">Internal Linking Architecture</div>
+      <div class="skill-item">On-Page &amp; Off-Page SEO</div>
+      <div class="skill-item">Managing Authors &amp; Linkbuilders</div>
+      <div class="skill-item">Cross-Functional Team Coordination</div>
+      <div class="skill-item">Client Communication &amp; Reporting</div>
+      <div class="skill-item">Campaign Strategy &amp; Project Mgmt</div>
+      <div class="skill-item">Shopify / WordPress / Webflow</div>
+      <div class="skill-item">AI Content Workflows (Claude, GPT)</div>
+      <div class="skill-item">Negative Keyword Pipelines</div>
+    </div>
+  </div>
+
+  <!-- EXPERIENCE -->
+  <div class="section">
+    <div class="section-title">Professional Experience</div>
+
+    <!-- SHOPIFY STORE -->
+    <div class="job">
+      <div class="job-header">
+        <span class="job-title">E-Commerce Owner &amp; SEO Specialist</span>
+        <span class="job-dates">2022 - Present</span>
+      </div>
+      <div class="job-company">RoyalSparkleCreations.com - Shopify E-Commerce Store &nbsp;|&nbsp; Boise, ID (Self-Employed)</div>
+
+      <div class="metrics-bar">
+        <div class="metric-box"><span class="metric-num">$12,957</span><span class="metric-label">Verified Revenue (1099-K)</span></div>
+        <div class="metric-box"><span class="metric-num">248</span><span class="metric-label">Transactions Processed</span></div>
+        <div class="metric-box"><span class="metric-num">22,000+</span><span class="metric-label">Impressions from Cold Start</span></div>
+        <div class="metric-box"><span class="metric-num">$0</span><span class="metric-label">Paid Ad Spend</span></div>
+      </div>
+
+      <ul class="job-bullets">
+        <li>Built and managed a <strong>Shopify e-commerce store</strong> end-to-end. Product pages, collections, landing pages, checkout optimization, and content updates.</li>
+        <li>Drove <strong>$12,957 in verified sales revenue</strong> (Shopify Payments 1099-K, 248 transactions) through <strong>organic SEO and Google Shopping exclusively</strong>. Zero paid advertising spend.</li>
+        <li>Executed complete <strong>Google Merchant Center setup</strong>: product feed creation, title optimization, attribute mapping, and ongoing feed management.</li>
+        <li>Conducted <strong>keyword research and on-page SEO optimization</strong> across all product pages, collection pages, and meta descriptions.</li>
+        <li>Created and published <strong>SEO-driven content</strong> including product descriptions, collection copy, and blog posts structured around buyer-intent keywords.</li>
+        <li>Set up <strong>GA4 tracking, Search Console monitoring</strong>, and campaign performance reporting to measure organic traffic, conversions, and revenue.</li>
+        <li>Managed <strong>email marketing campaigns</strong> including welcome flows, promotional sends, and post-purchase sequences via Klaviyo and Mailchimp.</li>
+      </ul>
+    </div>
+
+    <!-- JLS TRADING -->
+    <div class="job">
+      <div class="job-header">
+        <span class="job-title">PPC Automation Engineer - AI Keyword &amp; Campaign Optimization</span>
+        <span class="job-dates">2022 - 2024</span>
+      </div>
+      <div class="job-company">JLS Trading Co. &nbsp;|&nbsp; Remote</div>
+      <ul class="job-bullets">
+        <li>Built a <strong>custom AI keyword relevancy system</strong> that processed thousands of search terms daily to evaluate PPC spend efficiency at the individual product level across a large-scale e-commerce catalog.</li>
+        <li>System scored keyword-to-product relevancy, flagged wasteful spend on irrelevant search terms, and surfaced high-intent keywords for <strong>Google Ads and Amazon Ads campaigns</strong>.</li>
+        <li>Managed and optimized <strong>paid search campaigns</strong> across thousands of SKUs simultaneously, concentrating ad spend on terms with genuine purchase intent.</li>
+        <li>Built automated <strong>campaign performance reporting</strong> pipelines delivering daily keyword-level insights across the full product catalog.</li>
+        <li>Applied <strong>AI and machine learning tools</strong> to keyword research, search term analysis, negative keyword identification, and match-type optimization at scale.</li>
+      </ul>
+    </div>
+
+    <!-- DATA ENTRY / TEKSYSTEMS -->
+    <div class="job">
+      <div class="job-header">
+        <span class="job-title">Data Entry Specialist</span>
+        <span class="job-dates">2021 - 2022</span>
+      </div>
+      <div class="job-company">TEKsystems &nbsp;|&nbsp; Boise, ID</div>
+      <ul class="job-bullets">
+        <li>Managed high-volume, accuracy-critical data entry and verification tasks. Built the <strong>attention to detail</strong> essential to SEO campaign execution and content QA.</li>
+        <li>Maintained strict quality control standards across product information, pricing, and content data.</li>
+        <li>Worked within structured team workflows managing multiple simultaneous data projects against tight deadlines.</li>
+      </ul>
+    </div>
+
+    <!-- WEB DEVELOPER -->
+    <div class="job">
+      <div class="job-header">
+        <span class="job-title">Web Developer &amp; SEO Consultant</span>
+        <span class="job-dates">2020 - Present</span>
+      </div>
+      <div class="job-company">Freelance &nbsp;|&nbsp; Boise, ID</div>
+      <ul class="job-bullets">
+        <li>Designed and developed websites using <strong>WordPress, Shopify, HTML, CSS, and JavaScript</strong>. Hands-on management of product pages, landing pages, and blog content.</li>
+        <li>Provided <strong>SEO consulting</strong> including technical audits, keyword research, Google Analytics setup, content strategy, and on-page optimization for small business clients.</li>
+        <li>Coordinated with <strong>designers, developers, and content writers</strong> across multiple client projects simultaneously.</li>
+        <li>Implemented <strong>SEO-focused content improvements</strong> including keyword-optimized descriptions, image optimization, internal linking, and structured data across client sites.</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <!-- EDUCATION -->
+  <div class="section">
+    <div class="section-title">Education &amp; Certifications</div>
+    <div class="edu-row" style="margin-bottom: 6px;">
+      <div>
+        <span class="edu-degree">Google Analytics Certification &nbsp;</span>
+        <span class="edu-school">Google - Digital Marketing &amp; E-Commerce</span>
+      </div>
+      <span class="edu-year">2023</span>
+    </div>
+    <div class="edu-row" style="margin-bottom: 6px;">
+      <div>
+        <span class="edu-degree">Google Ads - Search &amp; Shopping Certification &nbsp;</span>
+        <span class="edu-school">Google Skillshop</span>
+      </div>
+      <span class="edu-year">2023</span>
+    </div>
+    <div class="edu-row" style="margin-bottom: 6px;">
+      <div>
+        <span class="edu-degree">Shopify Partner / E-Commerce Operations &nbsp;</span>
+        <span class="edu-school">Shopify Learn</span>
+      </div>
+      <span class="edu-year">2022</span>
+    </div>
+    <div class="edu-row">
+      <div>
+        <span class="edu-degree">Continuous Self-Directed Education &nbsp;</span>
+        <span class="edu-school">SEO, GEO, Content Strategy, AI Marketing Tools, SaaS Growth</span>
+      </div>
+      <span class="edu-year">2020-Present</span>
+    </div>
+  </div>
+
+  <!-- ADDITIONAL -->
+  <div class="section">
+    <div class="section-title">Additional Qualifications</div>
+    <ul class="job-bullets">
+      <li><strong>Multi-client campaign management:</strong> managed distinct campaigns, strategies, and reporting across multiple concurrent projects. Comfortable scaling to six accounts while maintaining quality on each.</li>
+      <li><strong>AI workflow proficiency:</strong> daily use of AI tools for content drafts, keyword analysis, reporting automation, and search term scoring. Built production-grade AI systems, not just prompts.</li>
+      <li><strong>Agency-compatible work style:</strong> experienced coordinating with developers, designers, linkbuilders, and content writers. Comfortable managing internal teams and client expectations simultaneously.</li>
+      <li><strong>SaaS and startup familiarity:</strong> deep understanding of MRR-focused growth, content-led acquisition, and the competitive dynamics of challenger brands entering established markets.</li>
+    </ul>
+  </div>
+
+</div>
+</body>
+</html>
